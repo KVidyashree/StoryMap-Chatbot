@@ -1,0 +1,102 @@
+/* PwC Theme */
+:root {
+  --pwc-orange: #ff6a13;
+  --pwc-orange-dark: #e85f10;
+  --light-gray: #f7f7f7;
+  --text-dark: #333;
+  --bot-gray: #ececec;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background:#ffffff;
+  margin:0;
+  padding:0;
+}
+
+.header {
+  width:100%;
+  background: var(--pwc-orange);
+  color:white;
+  padding:18px 30px;
+  font-size:22px;
+  font-weight:bold;
+  text-align:center;
+  box-shadow:0 2px 6px rgba(0,0,0,0.12);
+}
+
+.container {
+  width:760px;
+  margin:40px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+#chatbox {
+  height:400px;
+  overflow:auto;
+  background:var(--light-gray);
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+.msg {
+  margin:10px 0;
+  padding:10px 14px;
+  border-radius:8px;
+  max-width:82%;
+  line-height:1.4em;
+}
+
+.msg.user {
+  background: var(--pwc-orange);
+  color:white;
+  margin-left:auto;
+  text-align:right;
+  border-bottom-right-radius:2px;
+}
+
+.msg.bot {
+  background: var(--bot-gray);
+  color:var(--text-dark);
+  border-bottom-left-radius:2px;
+}
+
+.controls {
+  margin-top:14px;
+  display:flex;
+  gap:8px;
+}
+
+.controls input {
+  flex:1;
+  padding:12px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:15px;
+}
+
+.controls button {
+  padding:12px 18px;
+  border-radius:6px;
+  border:none;
+  background: var(--pwc-orange);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.controls button:hover {
+  background: var(--pwc-orange-dark);
+}
+
+.hint {
+  color:#777;
+  font-size:0.85em;
+  margin-top:8px;
+  text-align:center;
+}
